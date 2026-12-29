@@ -11,7 +11,7 @@ const SITE = {
 
   /*  GUIDE  (the "Start here" box for the site owner) */
   guide: {
-    show: true,              
+    show: false,              
   },
 
   /* COMMUNITY  (where this template comes from) */
